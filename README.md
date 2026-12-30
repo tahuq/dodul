@@ -1,6 +1,6 @@
-# dodul
+# sorep
 
-Use dodul when you want invoice total on monetary amounts to fail loudly in CI instead of quietly in production.
+sorep, the bupukus release, is a tool for when you want invoice total on monetary amounts to fail loudly in CI instead of quietly in production.
 
 Invoice total checks for monetary amounts (python, single file, no dependencies)
 
@@ -17,7 +17,7 @@ Invoice total checks for monetary amounts (python, single file, no dependencies)
 ## Quick start
 
 ```sh
-python -m dodul sample.money
+python -m sorep sample.money
 ```
 
 From code:
@@ -88,12 +88,12 @@ Rounding rules (half-even vs half-up) change totals. Currencies have different m
 ## Example run
 
 ```
-[FIXABLE] dodul amount=1 rounding rules (half-even vs half-up) change totals
-[FIXABLE] dodul amount=2 currencies have different minor units: JPY has none, KWD has
-[FIXABLE] dodul amount=3 splitting an amount three ways must place the leftover cent 
-[OK] dodul amount=4 ISO 4217 codes change when currencies are redenominated
-[OK] dodul amount=5 floating-point arithmetic cannot represent most decimal cent
-[WARN] dodul amount=6 a symbol like $ is shared by many currencies
+[FIXABLE] sorep amount=1 rounding rules (half-even vs half-up) change totals
+[FIXABLE] sorep amount=2 currencies have different minor units: JPY has none, KWD has
+[FIXABLE] sorep amount=3 splitting an amount three ways must place the leftover cent 
+[OK] sorep amount=4 ISO 4217 codes change when currencies are redenominated
+[OK] sorep amount=5 floating-point arithmetic cannot represent most decimal cent
+[WARN] sorep amount=6 a symbol like $ is shared by many currencies
 ```
 
 ## How it is tested
